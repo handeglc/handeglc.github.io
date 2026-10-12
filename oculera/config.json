@@ -62,5 +62,13 @@
   "uae": {
     "restApiUrl": "https://uae.api.oculera.site",
     "webSocketApiUrl": "wss://uae.api.oculera.site"
+  },
+  "usa": {
+  "restApiUrl": "https://usa.api.oculera.site",
+  "webSocketApiUrl": "wss://usa.api.oculera.site"
+  },
+  "demo": {
+  "restApiUrl": "https://staging.api.oculera.site",
+  "webSocketApiUrl": "wss://staging.api.oculera.site"
   }
 }
