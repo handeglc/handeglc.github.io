@@ -67,8 +67,12 @@
     "restApiUrl": "https://usa.api.oculera.site",
     "webSocketApiUrl": "wss://usa.api.oculera.site"
   },
-  "demo": {
+  "staging": {
     "restApiUrl": "https://staging.api.oculera.site",
     "webSocketApiUrl": "wss://staging.api.oculera.site"
+  },
+  "prod": {
+    "restApiUrl": "https://api.oculera.site",
+    "webSocketApiUrl": "wss://api.oculera.site"
   }
 }
